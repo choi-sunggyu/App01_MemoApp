@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.App01_MemoApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.App01_MemoApp" parent="Base.Theme.App01_MemoApp" />
+
+    <!--스플래시 화면은 사용자가 처음보는 화면인만큼 중요하다!-->
+    <style name="AppTheme.Staring" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item> <!--처음 스플래시 화면-->
+        <item name="postSplashScreenTheme">@style/Theme.App01_MemoApp</item> <!--처음 스플래시 화면이 사라지고 적용되는 화면-->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/logo_icon</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item> <!--스플래시 화면 지속시간 최대 1초-->
+        <item name="android:windowSplashScreenBrandingImage" tools:targetApi="s">@drawable/soft_logo</item> <!--이 코드는 31버전부터 적용됨-->
+    </style>
+
+</resources>
